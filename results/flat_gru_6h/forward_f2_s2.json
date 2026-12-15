@@ -1,0 +1,11 @@
+{
+  "method": "flat_gru_6h",
+  "protocol": "forward",
+  "fold": 2,
+  "seed": 2,
+  "n": 528,
+  "rmse": 1.1023192533266966,
+  "parameters": 22017,
+  "epochs": 150,
+  "seconds": 44.76
+}

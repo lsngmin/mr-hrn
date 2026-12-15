@@ -1,0 +1,11 @@
+{
+  "method": "zero_missing_query",
+  "protocol": "year",
+  "fold": 0,
+  "seed": 0,
+  "n": 413,
+  "rmse": 1.1545210134355233,
+  "parameters": 97412,
+  "epochs": 150,
+  "seconds": 181.69
+}

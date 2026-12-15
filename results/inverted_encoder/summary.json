@@ -1,0 +1,141 @@
+{
+  "method": {
+    "id": "inverted_encoder",
+    "group": 0,
+    "encoder": "itransformer"
+  },
+  "records": [
+    {
+      "method": "inverted_encoder",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 2,
+      "n": 540,
+      "rmse": 1.1541096384154357,
+      "parameters": 238017,
+      "epochs": 150,
+      "seconds": 42.39
+    },
+    {
+      "method": "inverted_encoder",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 2,
+      "n": 528,
+      "rmse": 1.3135808810605714,
+      "parameters": 238017,
+      "epochs": 150,
+      "seconds": 103.34
+    },
+    {
+      "method": "inverted_encoder",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 2,
+      "n": 535,
+      "rmse": 1.0308212012199158,
+      "parameters": 238017,
+      "epochs": 150,
+      "seconds": 84.85
+    },
+    {
+      "method": "inverted_encoder",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 0,
+      "n": 528,
+      "rmse": 1.2159475257824608,
+      "parameters": 238017,
+      "epochs": 150,
+      "seconds": 124.91
+    },
+    {
+      "method": "inverted_encoder",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 1,
+      "n": 535,
+      "rmse": 0.8497105988178132,
+      "parameters": 238017,
+      "epochs": 150,
+      "seconds": 82.01
+    },
+    {
+      "method": "inverted_encoder",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 1,
+      "n": 528,
+      "rmse": 1.0889850247987014,
+      "parameters": 238017,
+      "epochs": 150,
+      "seconds": 122.18
+    },
+    {
+      "method": "inverted_encoder",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 1,
+      "n": 540,
+      "rmse": 1.186639997548466,
+      "parameters": 238017,
+      "epochs": 150,
+      "seconds": 38.12
+    },
+    {
+      "method": "inverted_encoder",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 1,
+      "n": 413,
+      "rmse": 1.3334763685314515,
+      "parameters": 238017,
+      "epochs": 150,
+      "seconds": 191.02
+    },
+    {
+      "method": "inverted_encoder",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 0,
+      "n": 535,
+      "rmse": 0.9908021792513567,
+      "parameters": 238017,
+      "epochs": 150,
+      "seconds": 85.37
+    },
+    {
+      "method": "inverted_encoder",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 0,
+      "n": 413,
+      "rmse": 1.3367374948341009,
+      "parameters": 238017,
+      "epochs": 150,
+      "seconds": 194.5
+    },
+    {
+      "method": "inverted_encoder",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 0,
+      "n": 540,
+      "rmse": 1.1249417292662502,
+      "parameters": 238017,
+      "epochs": 150,
+      "seconds": 43.34
+    },
+    {
+      "method": "inverted_encoder",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 2,
+      "n": 413,
+      "rmse": 1.2701299924015197,
+      "parameters": 238017,
+      "epochs": 150,
+      "seconds": 152.62
+    }
+  ]
+}

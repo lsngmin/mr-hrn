@@ -1,0 +1,131 @@
+{
+  "version": "2026-11-09-v1",
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "base": {
+    "d_model": 64,
+    "L": 3,
+    "dropout": 0.3,
+    "lr": 0.001,
+    "weight_decay": 0.01,
+    "epochs": 150,
+    "batch_size": 64,
+    "patience": 20,
+    "slot_stride": 1,
+    "verbose": false
+  },
+  "methods": [
+    {
+      "id": "mrhrn",
+      "group": 0
+    },
+    {
+      "id": "flat_gru",
+      "group": 0,
+      "encoder": "gru"
+    },
+    {
+      "id": "patch_encoder",
+      "group": 0,
+      "encoder": "patchtst"
+    },
+    {
+      "id": "inverted_encoder",
+      "group": 0,
+      "encoder": "itransformer"
+    },
+    {
+      "id": "mrhrn_6h",
+      "group": 0,
+      "resolution": "6h"
+    },
+    {
+      "id": "flat_gru_6h",
+      "group": 0,
+      "encoder": "gru",
+      "resolution": "6h"
+    },
+    {
+      "id": "no_growth",
+      "group": 0,
+      "ablation": "no_growth"
+    },
+    {
+      "id": "no_past_harvest",
+      "group": 0,
+      "ablation": "no_past"
+    },
+    {
+      "id": "softmax",
+      "group": 1,
+      "mid_fusion": "softmax"
+    },
+    {
+      "id": "uniform_mean",
+      "group": 1,
+      "mid_fusion": "mean"
+    },
+    {
+      "id": "unconditional_gate",
+      "group": 1,
+      "mid_fusion": "uncond"
+    },
+    {
+      "id": "no_lowfreq",
+      "group": 1,
+      "ablation": "no_lowfreq"
+    },
+    {
+      "id": "zero_missing_query",
+      "group": 1,
+      "missing": "zero"
+    },
+    {
+      "id": "locf_growth",
+      "group": 1,
+      "missing": "locf"
+    },
+    {
+      "id": "growth_10pct",
+      "group": 1,
+      "rate": 0.1
+    },
+    {
+      "id": "flat_gru_growth_10pct",
+      "group": 1,
+      "encoder": "gru",
+      "rate": 0.1
+    }
+  ],
+  "annual": "2018 train / 2019 evaluation, previously inspected dataset",
+  "temporal": "2018 forward blocks 26-29,30-33,34-37; train w+4 <= first origin",
+  "selection": "fixed 150 epochs, no evaluation-driven stopping or tuning",
+  "missing": "primary preserves existing learned whole-query replacement when growth absent",
+  "controls": "flat controls use identical current low-frequency query and 15-minute or 6-hour mean environment",
+  "thinning": "retain approximately 10% of observed raw growth rows per plant, recompute differences; past harvest retained; fixed pattern seed",
+  "scope": "no external greenhouse added; encoder controls are project adaptations",
+  "dataset_sha256": "1caafb005196e16dd5acc7e15dac6d90003a075b58d1763915a7719c8678f9f2",
+  "code_sha256": {
+    "models/__init__.py": "fcd1d92e110754259b6551a61132dcbb229afb3e1d09cce6b2ea09ddc87c95bc",
+    "models/baselines.py": "3564004776a111df20545325ae535581cdf0f7cfcd252ec129df6450af4a568d",
+    "models/design.py": "28a249445b368bc7b90c2f9f7f181e81f2e66ead8fc16cf484094d2e053e6b46",
+    "models/linear.py": "83b7c8ca5839b083c1994dcfa7cd9e340da0f3a86341371db9a0c865840b6d2f",
+    "models/mrhan.py": "b995ccbba1c5489d0bca28908ff20e0ed388643cca89ca04191839e68563d69a",
+    "models/mrhan_v2.py": "d7648d8b657574571183f8507f2548b1ea8425697686680b7412988e789bcd71",
+    "models/registry.py": "3c530bf870dd2401ee692458faf3ef23c6b4da4398bbe48ee8643a57a3a7ddd7",
+    "models/spatial.py": "0e41702b400146d42a606bacf99b41c1d879adcce1979389f68e2c14aa6668af",
+    "pipeline/__init__.py": "bb835b12f9c2f6f3cb6653d6e267e45ca266910d6590c09a934621cd231ba986",
+    "pipeline/config.py": "2605bbcacfb73403e13d4a46104a98dd9fc21e194d1a79b052523e9c2e101a77",
+    "pipeline/features.py": "b7f4c925c7e87ab107534a23b5759b3aa1985b70a0e2840a4ff0f7a0ddb9afea",
+    "pipeline/s0_raw.py": "910280fb55c476404ab85199fad950696e2c1b35ed0ad96315f81b5dd659f1d9",
+    "pipeline/s1_build.py": "ad0fbb4ae0922543fc0a832aaf8ab9b01d726f5e245cef2cb38222d73271fc05",
+    "pipeline/s1_spatial.py": "122388ce2dbfffc68cc8012ae8667475547e36f4a8ffaef0a5d966f8fcd3371c",
+    "pipeline/s2_verify.py": "c19689677c6d369a90d3783023fbf9e6a1e59475a3d03c9f973f0f3bcc5ec498",
+    "pipeline/s3_data.py": "7ad23b78175a3838d16c9f9df2211f38b6d0ace71bed70bcffd7a23c2cfa25dd",
+    "pipeline/s4_train.py": "360c441d70872ec5a186438fa8e6608b4d91b78ffc2f923664662f7d9e971e12"
+  },
+  "runner_sha256": "583678c19ce004a43147217ae6b5f532eeb814f0c46391d066b2513e47c63395"
+}

@@ -1,0 +1,11 @@
+{
+  "method": "inverted_encoder",
+  "protocol": "year",
+  "fold": 0,
+  "seed": 0,
+  "n": 413,
+  "rmse": 1.3367374948341009,
+  "parameters": 238017,
+  "epochs": 150,
+  "seconds": 194.5
+}

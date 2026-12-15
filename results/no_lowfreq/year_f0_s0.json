@@ -1,0 +1,11 @@
+{
+  "method": "no_lowfreq",
+  "protocol": "year",
+  "fold": 0,
+  "seed": 0,
+  "n": 413,
+  "rmse": 1.1279395390714833,
+  "parameters": 97412,
+  "epochs": 150,
+  "seconds": 175.45
+}

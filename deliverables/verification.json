@@ -1,0 +1,136 @@
+{
+  "status": "passed",
+  "checked_prediction_files": 192,
+  "newly_trained_result_sets": 184,
+  "archived_result_sets": 8,
+  "checks": [
+    "frozen model/data/scientific protocol hashes unchanged",
+    "all expected method/seed/fold artifacts present",
+    "targets and sample IDs match data construction",
+    "all predictions finite and recorded RMSE matches",
+    "constant and cohort predictions are computed only from training labels",
+    "forward training labels end by first evaluation origin",
+    "all reused source hashes intact"
+  ],
+  "reused_files": [
+    "results/softmax/year_f0_s1.npz",
+    "results/softmax/year_f0_s2.npz",
+    "results/uniform_mean/year_f0_s0.npz",
+    "results/uniform_mean/year_f0_s1.npz",
+    "results/uniform_mean/year_f0_s2.npz",
+    "results/unconditional_gate/year_f0_s0.npz",
+    "results/unconditional_gate/year_f0_s1.npz",
+    "results/unconditional_gate/year_f0_s2.npz"
+  ],
+  "growth_availability": [
+    {
+      "method": "mrhrn",
+      "protocol": "year",
+      "fold": 0,
+      "train_n": 2573,
+      "test_n": 413,
+      "train_growth_observed": 1890,
+      "test_growth_observed": 311,
+      "train_lowfreq_dimensions": 8
+    },
+    {
+      "method": "mrhrn",
+      "protocol": "forward",
+      "fold": 0,
+      "train_n": 573,
+      "test_n": 540,
+      "train_growth_observed": 504,
+      "test_growth_observed": 318,
+      "train_lowfreq_dimensions": 8
+    },
+    {
+      "method": "mrhrn",
+      "protocol": "forward",
+      "fold": 1,
+      "train_n": 1105,
+      "test_n": 535,
+      "train_growth_observed": 900,
+      "test_growth_observed": 388,
+      "train_lowfreq_dimensions": 8
+    },
+    {
+      "method": "mrhrn",
+      "protocol": "forward",
+      "fold": 2,
+      "train_n": 1644,
+      "test_n": 528,
+      "train_growth_observed": 1217,
+      "test_growth_observed": 382,
+      "train_lowfreq_dimensions": 8
+    },
+    {
+      "method": "growth_10pct",
+      "protocol": "year",
+      "fold": 0,
+      "train_n": 2573,
+      "test_n": 413,
+      "train_growth_observed": 191,
+      "test_growth_observed": 32,
+      "train_lowfreq_dimensions": 8
+    },
+    {
+      "method": "growth_10pct",
+      "protocol": "forward",
+      "fold": 0,
+      "train_n": 573,
+      "test_n": 540,
+      "train_growth_observed": 59,
+      "test_growth_observed": 27,
+      "train_lowfreq_dimensions": 8
+    },
+    {
+      "method": "growth_10pct",
+      "protocol": "forward",
+      "fold": 1,
+      "train_n": 1105,
+      "test_n": 535,
+      "train_growth_observed": 93,
+      "test_growth_observed": 42,
+      "train_lowfreq_dimensions": 8
+    },
+    {
+      "method": "growth_10pct",
+      "protocol": "forward",
+      "fold": 2,
+      "train_n": 1644,
+      "test_n": 528,
+      "train_growth_observed": 125,
+      "test_growth_observed": 34,
+      "train_lowfreq_dimensions": 8
+    }
+  ],
+  "environment_missingness": {
+    "train": {
+      "plant_week_rows": 2622,
+      "missing_slots": 1918,
+      "total_slots": 1761984,
+      "fully_missing_days": 0,
+      "fully_missing_weeks": 0
+    },
+    "test": {
+      "plant_week_rows": 413,
+      "missing_slots": 84,
+      "total_slots": 277536,
+      "fully_missing_days": 0,
+      "fully_missing_weeks": 0
+    }
+  },
+  "runtime": {
+    "python": "3.12.13 | packaged by Anaconda, Inc. | (main, Mar 19 2026, 20:20:58) [GCC 14.3.0]",
+    "numpy": "2.4.4",
+    "torch": "2.6.0+cu124",
+    "cuda": "12.4",
+    "cudnn": 90100,
+    "os": "Linux-6.8.0-124-generic-x86_64-with-glibc2.35",
+    "gpu_names": [
+      "NVIDIA A40",
+      "NVIDIA A40"
+    ],
+    "deterministic_algorithms": false
+  }
+}

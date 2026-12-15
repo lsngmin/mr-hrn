@@ -1,0 +1,153 @@
+{
+  "method": {
+    "id": "uniform_mean",
+    "group": 1,
+    "mid_fusion": "mean"
+  },
+  "records": [
+    {
+      "method": "uniform_mean",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 2,
+      "n": 540,
+      "rmse": 1.1976713004717192,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 38.82
+    },
+    {
+      "method": "uniform_mean",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 2,
+      "n": 528,
+      "rmse": 1.2325564477073836,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 110.37
+    },
+    {
+      "method": "uniform_mean",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 2,
+      "n": 535,
+      "rmse": 1.192661072006501,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 75.74
+    },
+    {
+      "method": "uniform_mean",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 0,
+      "n": 528,
+      "rmse": 1.12274487741027,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 110.13
+    },
+    {
+      "method": "uniform_mean",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 1,
+      "n": 535,
+      "rmse": 0.8890296851374261,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 75.65
+    },
+    {
+      "method": "uniform_mean",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 1,
+      "n": 528,
+      "rmse": 0.7321512898812458,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 110.88
+    },
+    {
+      "method": "uniform_mean",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 1,
+      "n": 540,
+      "rmse": 1.0847012605702824,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 38.74
+    },
+    {
+      "method": "uniform_mean",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 1,
+      "n": 413,
+      "rmse": 1.231681961964215,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 0,
+      "execution_type": "archived_same_configuration",
+      "source_prediction_file": "/home/smin/mrhan/results/v2/pred/v2_mean_L=3_주평균.npz",
+      "source_sha256": "3df3a371ecb1b294174de2d6f095e1efd69e4dfeede1e163235d827c2932e328",
+      "reuse_basis": "same fixed-150-epoch annual configuration; full/softmax seed-0 replay verified; all targets and plant identities aligned; no weekly or sparsity reuse"
+    },
+    {
+      "method": "uniform_mean",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 0,
+      "n": 535,
+      "rmse": 3.0501635492360735,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 75.24
+    },
+    {
+      "method": "uniform_mean",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 0,
+      "n": 413,
+      "rmse": 1.1396566734916276,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 0,
+      "execution_type": "archived_same_configuration",
+      "source_prediction_file": "/home/smin/mrhan/results/v2/pred/v2_mean_L=3_주평균.npz",
+      "source_sha256": "3df3a371ecb1b294174de2d6f095e1efd69e4dfeede1e163235d827c2932e328",
+      "reuse_basis": "same fixed-150-epoch annual configuration; full/softmax seed-0 replay verified; all targets and plant identities aligned; no weekly or sparsity reuse"
+    },
+    {
+      "method": "uniform_mean",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 0,
+      "n": 540,
+      "rmse": 1.31903888746209,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 39.81
+    },
+    {
+      "method": "uniform_mean",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 2,
+      "n": 413,
+      "rmse": 1.1421028588558746,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 0,
+      "execution_type": "archived_same_configuration",
+      "source_prediction_file": "/home/smin/mrhan/results/v2/pred/v2_mean_L=3_주평균.npz",
+      "source_sha256": "3df3a371ecb1b294174de2d6f095e1efd69e4dfeede1e163235d827c2932e328",
+      "reuse_basis": "same fixed-150-epoch annual configuration; full/softmax seed-0 replay verified; all targets and plant identities aligned; no weekly or sparsity reuse"
+    }
+  ]
+}

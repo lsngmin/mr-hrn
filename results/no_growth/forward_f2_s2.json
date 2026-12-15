@@ -1,0 +1,11 @@
+{
+  "method": "no_growth",
+  "protocol": "forward",
+  "fold": 2,
+  "seed": 2,
+  "n": 528,
+  "rmse": 1.3672329287854368,
+  "parameters": 97412,
+  "epochs": 150,
+  "seconds": 116.08
+}

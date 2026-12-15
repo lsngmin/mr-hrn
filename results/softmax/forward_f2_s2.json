@@ -1,0 +1,11 @@
+{
+  "method": "softmax",
+  "protocol": "forward",
+  "fold": 2,
+  "seed": 2,
+  "n": 528,
+  "rmse": 1.2526091520429228,
+  "parameters": 97412,
+  "epochs": 150,
+  "seconds": 121.83
+}

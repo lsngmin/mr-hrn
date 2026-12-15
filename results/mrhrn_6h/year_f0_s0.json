@@ -1,0 +1,11 @@
+{
+  "method": "mrhrn_6h",
+  "protocol": "year",
+  "fold": 0,
+  "seed": 0,
+  "n": 413,
+  "rmse": 1.1523651973345972,
+  "parameters": 97412,
+  "epochs": 150,
+  "seconds": 141.41
+}

@@ -1,0 +1,69 @@
+{
+  "splits": [
+    {
+      "protocol": "year",
+      "fold": 0,
+      "train": 2573,
+      "evaluation": 413,
+      "train_weeks": [
+        18,
+        37
+      ],
+      "evaluation_weeks": [
+        13,
+        34
+      ]
+    },
+    {
+      "protocol": "forward",
+      "fold": 0,
+      "train": 573,
+      "evaluation": 540,
+      "train_weeks": [
+        18,
+        22
+      ],
+      "evaluation_weeks": [
+        26,
+        29
+      ]
+    },
+    {
+      "protocol": "forward",
+      "fold": 1,
+      "train": 1105,
+      "evaluation": 535,
+      "train_weeks": [
+        18,
+        26
+      ],
+      "evaluation_weeks": [
+        30,
+        33
+      ]
+    },
+    {
+      "protocol": "forward",
+      "fold": 2,
+      "train": 1644,
+      "evaluation": 528,
+      "train_weeks": [
+        18,
+        30
+      ],
+      "evaluation_weeks": [
+        34,
+        37
+      ]
+    }
+  ],
+  "constant_year": 1.061597491625003,
+  "cohort_year": 1.1704337696357645,
+  "growth_thinning_preserves_harvest": true,
+  "growth_observed_rows": [
+    1890,
+    191
+  ],
+  "aligned_inputs_equal": true,
+  "all_method_forward_passes": true
+}

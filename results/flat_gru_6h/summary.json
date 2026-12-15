@@ -1,0 +1,142 @@
+{
+  "method": {
+    "id": "flat_gru_6h",
+    "group": 0,
+    "encoder": "gru",
+    "resolution": "6h"
+  },
+  "records": [
+    {
+      "method": "flat_gru_6h",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 2,
+      "n": 540,
+      "rmse": 1.3526703715649264,
+      "parameters": 22017,
+      "epochs": 150,
+      "seconds": 8.18
+    },
+    {
+      "method": "flat_gru_6h",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 2,
+      "n": 528,
+      "rmse": 1.1023192533266966,
+      "parameters": 22017,
+      "epochs": 150,
+      "seconds": 44.76
+    },
+    {
+      "method": "flat_gru_6h",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 2,
+      "n": 535,
+      "rmse": 1.8671206353555034,
+      "parameters": 22017,
+      "epochs": 150,
+      "seconds": 27.57
+    },
+    {
+      "method": "flat_gru_6h",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 0,
+      "n": 528,
+      "rmse": 0.955353146228652,
+      "parameters": 22017,
+      "epochs": 150,
+      "seconds": 45.22
+    },
+    {
+      "method": "flat_gru_6h",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 1,
+      "n": 535,
+      "rmse": 1.4319929956902266,
+      "parameters": 22017,
+      "epochs": 150,
+      "seconds": 31.76
+    },
+    {
+      "method": "flat_gru_6h",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 1,
+      "n": 528,
+      "rmse": 1.1140723378995012,
+      "parameters": 22017,
+      "epochs": 150,
+      "seconds": 45.89
+    },
+    {
+      "method": "flat_gru_6h",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 1,
+      "n": 540,
+      "rmse": 1.8447992578185073,
+      "parameters": 22017,
+      "epochs": 150,
+      "seconds": 15.33
+    },
+    {
+      "method": "flat_gru_6h",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 1,
+      "n": 413,
+      "rmse": 1.2694989470794849,
+      "parameters": 22017,
+      "epochs": 150,
+      "seconds": 70.41
+    },
+    {
+      "method": "flat_gru_6h",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 0,
+      "n": 535,
+      "rmse": 1.9621940201987444,
+      "parameters": 22017,
+      "epochs": 150,
+      "seconds": 31.86
+    },
+    {
+      "method": "flat_gru_6h",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 0,
+      "n": 413,
+      "rmse": 1.2675504374885085,
+      "parameters": 22017,
+      "epochs": 150,
+      "seconds": 71.93
+    },
+    {
+      "method": "flat_gru_6h",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 0,
+      "n": 540,
+      "rmse": 1.1477233987683286,
+      "parameters": 22017,
+      "epochs": 150,
+      "seconds": 15.79
+    },
+    {
+      "method": "flat_gru_6h",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 2,
+      "n": 413,
+      "rmse": 1.2923323540877139,
+      "parameters": 22017,
+      "epochs": 150,
+      "seconds": 72.21
+    }
+  ]
+}

@@ -1,0 +1,839 @@
+{
+  "interpretation": "Exploratory paired intervals conditional on existing trained seeds and available greenhouse/years; no multiple-comparison adjustment. Time blocks resample contiguous observed weeks, including across forward-evaluation fold boundaries. Only twelve forward origin weeks and one held-out season are available; do not interpret as evidence of cross-season generalization.",
+  "statistic": "mean per-seed RMSE difference, other minus MR-HRN",
+  "block_length": 4,
+  "results": {
+    "year": {
+      "plant": {
+        "flat_gru": {
+          "difference_other_minus_mrhrn": 0.1332024387520221,
+          "ci95": [
+            0.10146106204711682,
+            0.1606717263606614
+          ],
+          "draws": 5000
+        },
+        "patch_encoder": {
+          "difference_other_minus_mrhrn": 0.041581112285595356,
+          "ci95": [
+            -0.008546921376005965,
+            0.09214709304501058
+          ],
+          "draws": 5000
+        },
+        "inverted_encoder": {
+          "difference_other_minus_mrhrn": 0.15868936140953593,
+          "ci95": [
+            0.0714313879512178,
+            0.2596927210064406
+          ],
+          "draws": 5000
+        },
+        "mrhrn_6h": {
+          "difference_other_minus_mrhrn": 0.01670700145311521,
+          "ci95": [
+            -0.009975193293809193,
+            0.04457002094705632
+          ],
+          "draws": 5000
+        },
+        "flat_gru_6h": {
+          "difference_other_minus_mrhrn": 0.12170198903908114,
+          "ci95": [
+            0.08132302244790549,
+            0.162680903638491
+          ],
+          "draws": 5000
+        },
+        "no_growth": {
+          "difference_other_minus_mrhrn": -0.053532210171685524,
+          "ci95": [
+            -0.14395955930818163,
+            0.03598359408492539
+          ],
+          "draws": 5000
+        },
+        "no_past_harvest": {
+          "difference_other_minus_mrhrn": 0.058284215861289734,
+          "ci95": [
+            0.019243771006078245,
+            0.09505382976533036
+          ],
+          "draws": 5000
+        },
+        "softmax": {
+          "difference_other_minus_mrhrn": 0.03458713106427469,
+          "ci95": [
+            0.01467636114289644,
+            0.05220644944995316
+          ],
+          "draws": 5000
+        },
+        "uniform_mean": {
+          "difference_other_minus_mrhrn": 0.0163885742577512,
+          "ci95": [
+            -0.00038159643495654685,
+            0.03311922327687686
+          ],
+          "draws": 5000
+        },
+        "unconditional_gate": {
+          "difference_other_minus_mrhrn": -0.014081859020123932,
+          "ci95": [
+            -0.04017122006804744,
+            0.012931879405336084
+          ],
+          "draws": 5000
+        },
+        "no_lowfreq": {
+          "difference_other_minus_mrhrn": -0.012190197174588135,
+          "ci95": [
+            -0.10789573475625093,
+            0.07746261343271918
+          ],
+          "draws": 5000
+        },
+        "zero_missing_query": {
+          "difference_other_minus_mrhrn": -0.012478789144052982,
+          "ci95": [
+            -0.028858522362890375,
+            0.003424478932394257
+          ],
+          "draws": 5000
+        },
+        "locf_growth": {
+          "difference_other_minus_mrhrn": -0.00905470581126977,
+          "ci95": [
+            -0.04397400941622016,
+            0.028732140970056153
+          ],
+          "draws": 5000
+        },
+        "growth_10pct": {
+          "difference_other_minus_mrhrn": 0.03649267600566808,
+          "ci95": [
+            -0.058300617437511616,
+            0.12498422481567392
+          ],
+          "draws": 5000
+        },
+        "flat_gru_growth_10pct": {
+          "difference_other_minus_mrhrn": 0.11376417719499754,
+          "ci95": [
+            0.019312986712582907,
+            0.2057635683179739
+          ],
+          "draws": 5000
+        },
+        "constant": {
+          "difference_other_minus_mrhrn": -0.0931610988878182,
+          "ci95": [
+            -0.19105897581858924,
+            0.0021635224794641565
+          ],
+          "draws": 5000
+        },
+        "cohort": {
+          "difference_other_minus_mrhrn": 0.01567517912294325,
+          "ci95": [
+            -0.10236279282001076,
+            0.13055322753682766
+          ],
+          "draws": 5000
+        }
+      },
+      "time": {
+        "flat_gru": {
+          "difference_other_minus_mrhrn": 0.1332024387520221,
+          "ci95": [
+            0.04064391634396473,
+            0.24466125493534607
+          ],
+          "draws": 5000
+        },
+        "patch_encoder": {
+          "difference_other_minus_mrhrn": 0.041581112285595356,
+          "ci95": [
+            -0.019737976730229954,
+            0.10379373837551166
+          ],
+          "draws": 5000
+        },
+        "inverted_encoder": {
+          "difference_other_minus_mrhrn": 0.15868936140953593,
+          "ci95": [
+            -0.03304668306360101,
+            0.402219766180942
+          ],
+          "draws": 5000
+        },
+        "mrhrn_6h": {
+          "difference_other_minus_mrhrn": 0.01670700145311521,
+          "ci95": [
+            -0.045581654713878116,
+            0.08155235021400588
+          ],
+          "draws": 5000
+        },
+        "flat_gru_6h": {
+          "difference_other_minus_mrhrn": 0.12170198903908114,
+          "ci95": [
+            -0.009404419837892346,
+            0.2701926005770277
+          ],
+          "draws": 5000
+        },
+        "no_growth": {
+          "difference_other_minus_mrhrn": -0.053532210171685524,
+          "ci95": [
+            -0.1339430580890836,
+            0.019984673298712407
+          ],
+          "draws": 5000
+        },
+        "no_past_harvest": {
+          "difference_other_minus_mrhrn": 0.058284215861289734,
+          "ci95": [
+            0.02712419585099603,
+            0.089276496255751
+          ],
+          "draws": 5000
+        },
+        "softmax": {
+          "difference_other_minus_mrhrn": 0.03458713106427469,
+          "ci95": [
+            0.019611617775560405,
+            0.05282190739039487
+          ],
+          "draws": 5000
+        },
+        "uniform_mean": {
+          "difference_other_minus_mrhrn": 0.0163885742577512,
+          "ci95": [
+            -0.008309135923908358,
+            0.03554961211736705
+          ],
+          "draws": 5000
+        },
+        "unconditional_gate": {
+          "difference_other_minus_mrhrn": -0.014081859020123932,
+          "ci95": [
+            -0.0812947772150076,
+            0.06222477406526394
+          ],
+          "draws": 5000
+        },
+        "no_lowfreq": {
+          "difference_other_minus_mrhrn": -0.012190197174588135,
+          "ci95": [
+            -0.053212606252914164,
+            0.012270738475946657
+          ],
+          "draws": 5000
+        },
+        "zero_missing_query": {
+          "difference_other_minus_mrhrn": -0.012478789144052982,
+          "ci95": [
+            -0.02936429401167676,
+            0.007260823551130825
+          ],
+          "draws": 5000
+        },
+        "locf_growth": {
+          "difference_other_minus_mrhrn": -0.00905470581126977,
+          "ci95": [
+            -0.03510999939764541,
+            0.013924617534214066
+          ],
+          "draws": 5000
+        },
+        "growth_10pct": {
+          "difference_other_minus_mrhrn": 0.03649267600566808,
+          "ci95": [
+            -0.0035080361610626376,
+            0.07175997578663511
+          ],
+          "draws": 5000
+        },
+        "flat_gru_growth_10pct": {
+          "difference_other_minus_mrhrn": 0.11376417719499754,
+          "ci95": [
+            0.021831430280305694,
+            0.20790926558351594
+          ],
+          "draws": 5000
+        },
+        "constant": {
+          "difference_other_minus_mrhrn": -0.0931610988878182,
+          "ci95": [
+            -0.17564802829979898,
+            -0.015677921225054896
+          ],
+          "draws": 5000
+        },
+        "cohort": {
+          "difference_other_minus_mrhrn": 0.01567517912294325,
+          "ci95": [
+            -0.1682286196687401,
+            0.24746763184913592
+          ],
+          "draws": 5000
+        }
+      },
+      "two_way": {
+        "flat_gru": {
+          "difference_other_minus_mrhrn": 0.1332024387520221,
+          "ci95": [
+            0.0356227901393409,
+            0.258546905882199
+          ],
+          "draws": 5000
+        },
+        "patch_encoder": {
+          "difference_other_minus_mrhrn": 0.041581112285595356,
+          "ci95": [
+            -0.05882059411798347,
+            0.11669165938772297
+          ],
+          "draws": 5000
+        },
+        "inverted_encoder": {
+          "difference_other_minus_mrhrn": 0.15868936140953593,
+          "ci95": [
+            -0.05276719553744299,
+            0.41716863536354254
+          ],
+          "draws": 5000
+        },
+        "mrhrn_6h": {
+          "difference_other_minus_mrhrn": 0.01670700145311521,
+          "ci95": [
+            -0.05384146406473276,
+            0.09499618006460883
+          ],
+          "draws": 5000
+        },
+        "flat_gru_6h": {
+          "difference_other_minus_mrhrn": 0.12170198903908114,
+          "ci95": [
+            -0.023875548514639938,
+            0.28662767618699414
+          ],
+          "draws": 5000
+        },
+        "no_growth": {
+          "difference_other_minus_mrhrn": -0.053532210171685524,
+          "ci95": [
+            -0.20158378764748883,
+            0.06203082433600323
+          ],
+          "draws": 5000
+        },
+        "no_past_harvest": {
+          "difference_other_minus_mrhrn": 0.058284215861289734,
+          "ci95": [
+            0.008817288318354722,
+            0.11694431865191884
+          ],
+          "draws": 5000
+        },
+        "softmax": {
+          "difference_other_minus_mrhrn": 0.03458713106427469,
+          "ci95": [
+            0.005783422398745498,
+            0.061299109622912774
+          ],
+          "draws": 5000
+        },
+        "uniform_mean": {
+          "difference_other_minus_mrhrn": 0.0163885742577512,
+          "ci95": [
+            -0.02107122203338119,
+            0.0442591797911094
+          ],
+          "draws": 5000
+        },
+        "unconditional_gate": {
+          "difference_other_minus_mrhrn": -0.014081859020123932,
+          "ci95": [
+            -0.09773574254676722,
+            0.06791286300683463
+          ],
+          "draws": 5000
+        },
+        "no_lowfreq": {
+          "difference_other_minus_mrhrn": -0.012190197174588135,
+          "ci95": [
+            -0.13584987401350557,
+            0.09313373809150621
+          ],
+          "draws": 5000
+        },
+        "zero_missing_query": {
+          "difference_other_minus_mrhrn": -0.012478789144052982,
+          "ci95": [
+            -0.042304656247947464,
+            0.011316569836027354
+          ],
+          "draws": 5000
+        },
+        "locf_growth": {
+          "difference_other_minus_mrhrn": -0.00905470581126977,
+          "ci95": [
+            -0.04928560091585718,
+            0.036445470190429666
+          ],
+          "draws": 5000
+        },
+        "growth_10pct": {
+          "difference_other_minus_mrhrn": 0.03649267600566808,
+          "ci95": [
+            -0.08502273200320642,
+            0.14371306925169697
+          ],
+          "draws": 5000
+        },
+        "flat_gru_growth_10pct": {
+          "difference_other_minus_mrhrn": 0.11376417719499754,
+          "ci95": [
+            -0.035698925843592993,
+            0.2626219082678517
+          ],
+          "draws": 5000
+        },
+        "constant": {
+          "difference_other_minus_mrhrn": -0.0931610988878182,
+          "ci95": [
+            -0.24178424953789646,
+            0.05012837085697145
+          ],
+          "draws": 5000
+        },
+        "cohort": {
+          "difference_other_minus_mrhrn": 0.01567517912294325,
+          "ci95": [
+            -0.2241960791555807,
+            0.30052339583368104
+          ],
+          "draws": 5000
+        }
+      }
+    },
+    "forward": {
+      "plant": {
+        "flat_gru": {
+          "difference_other_minus_mrhrn": 0.09340745817773599,
+          "ci95": [
+            0.0501044468851978,
+            0.13691119165659454
+          ],
+          "draws": 5000
+        },
+        "patch_encoder": {
+          "difference_other_minus_mrhrn": 0.03849892600687799,
+          "ci95": [
+            0.018446778630553363,
+            0.058436544150635324
+          ],
+          "draws": 5000
+        },
+        "inverted_encoder": {
+          "difference_other_minus_mrhrn": -0.15883346439136714,
+          "ci95": [
+            -0.20140532317340235,
+            -0.11948479581445287
+          ],
+          "draws": 5000
+        },
+        "mrhrn_6h": {
+          "difference_other_minus_mrhrn": -0.08849000005820384,
+          "ci95": [
+            -0.10568562472863409,
+            -0.0716661661239822
+          ],
+          "draws": 5000
+        },
+        "flat_gru_6h": {
+          "difference_other_minus_mrhrn": 0.19477703597041796,
+          "ci95": [
+            0.14710977070366849,
+            0.24188695824894263
+          ],
+          "draws": 5000
+        },
+        "no_growth": {
+          "difference_other_minus_mrhrn": 0.1885592177638049,
+          "ci95": [
+            0.13646704089388048,
+            0.2411597231273081
+          ],
+          "draws": 5000
+        },
+        "no_past_harvest": {
+          "difference_other_minus_mrhrn": -0.13927923987644797,
+          "ci95": [
+            -0.17314673429941482,
+            -0.10594420501881383
+          ],
+          "draws": 5000
+        },
+        "softmax": {
+          "difference_other_minus_mrhrn": 0.05744169642629893,
+          "ci95": [
+            0.033369862110730585,
+            0.08093697668953788
+          ],
+          "draws": 5000
+        },
+        "uniform_mean": {
+          "difference_other_minus_mrhrn": 0.1118155665445375,
+          "ci95": [
+            0.09642805567247156,
+            0.12669919019618603
+          ],
+          "draws": 5000
+        },
+        "unconditional_gate": {
+          "difference_other_minus_mrhrn": 0.18245741482280042,
+          "ci95": [
+            0.15851832243862607,
+            0.20564609844654733
+          ],
+          "draws": 5000
+        },
+        "no_lowfreq": {
+          "difference_other_minus_mrhrn": -0.028711071356815943,
+          "ci95": [
+            -0.0862930807447584,
+            0.027958849789419545
+          ],
+          "draws": 5000
+        },
+        "zero_missing_query": {
+          "difference_other_minus_mrhrn": -0.08373942901477593,
+          "ci95": [
+            -0.09700352971454013,
+            -0.07081539989935713
+          ],
+          "draws": 5000
+        },
+        "locf_growth": {
+          "difference_other_minus_mrhrn": 0.014998408402552954,
+          "ci95": [
+            -0.0033755536473534333,
+            0.033991358686541136
+          ],
+          "draws": 5000
+        },
+        "growth_10pct": {
+          "difference_other_minus_mrhrn": -0.014532132175427703,
+          "ci95": [
+            -0.08286741350018074,
+            0.0537370727089937
+          ],
+          "draws": 5000
+        },
+        "flat_gru_growth_10pct": {
+          "difference_other_minus_mrhrn": 0.1489470279298799,
+          "ci95": [
+            0.029613260018385594,
+            0.2758582509950881
+          ],
+          "draws": 5000
+        },
+        "constant": {
+          "difference_other_minus_mrhrn": -0.3125218422384034,
+          "ci95": [
+            -0.352163176034947,
+            -0.27431280774639133
+          ],
+          "draws": 5000
+        },
+        "cohort": {
+          "difference_other_minus_mrhrn": -0.30253290595584914,
+          "ci95": [
+            -0.34438439978476315,
+            -0.26247330397901125
+          ],
+          "draws": 5000
+        }
+      },
+      "time": {
+        "flat_gru": {
+          "difference_other_minus_mrhrn": 0.09340745817773599,
+          "ci95": [
+            -0.12824221922827606,
+            0.270695802401046
+          ],
+          "draws": 5000
+        },
+        "patch_encoder": {
+          "difference_other_minus_mrhrn": 0.03849892600687799,
+          "ci95": [
+            -0.06860410256101061,
+            0.13603277351945034
+          ],
+          "draws": 5000
+        },
+        "inverted_encoder": {
+          "difference_other_minus_mrhrn": -0.15883346439136714,
+          "ci95": [
+            -0.4389249750557848,
+            -0.0623426858974524
+          ],
+          "draws": 5000
+        },
+        "mrhrn_6h": {
+          "difference_other_minus_mrhrn": -0.08849000005820384,
+          "ci95": [
+            -0.1931311534686361,
+            -0.029666350022778804
+          ],
+          "draws": 5000
+        },
+        "flat_gru_6h": {
+          "difference_other_minus_mrhrn": 0.19477703597041796,
+          "ci95": [
+            0.01819926018077282,
+            0.4250052930181673
+          ],
+          "draws": 5000
+        },
+        "no_growth": {
+          "difference_other_minus_mrhrn": 0.1885592177638049,
+          "ci95": [
+            -0.23139270301556633,
+            0.49302841313443113
+          ],
+          "draws": 5000
+        },
+        "no_past_harvest": {
+          "difference_other_minus_mrhrn": -0.13927923987644797,
+          "ci95": [
+            -0.30385734413122195,
+            -0.037773575634226564
+          ],
+          "draws": 5000
+        },
+        "softmax": {
+          "difference_other_minus_mrhrn": 0.05744169642629893,
+          "ci95": [
+            -0.14645866471094818,
+            0.2811449972018148
+          ],
+          "draws": 5000
+        },
+        "uniform_mean": {
+          "difference_other_minus_mrhrn": 0.1118155665445375,
+          "ci95": [
+            -0.0595457215343412,
+            0.32945377859066277
+          ],
+          "draws": 5000
+        },
+        "unconditional_gate": {
+          "difference_other_minus_mrhrn": 0.18245741482280042,
+          "ci95": [
+            0.04185055706557158,
+            0.3863169987419826
+          ],
+          "draws": 5000
+        },
+        "no_lowfreq": {
+          "difference_other_minus_mrhrn": -0.028711071356815943,
+          "ci95": [
+            -0.19276794281286666,
+            0.12053921605293032
+          ],
+          "draws": 5000
+        },
+        "zero_missing_query": {
+          "difference_other_minus_mrhrn": -0.08373942901477593,
+          "ci95": [
+            -0.11919965548519589,
+            -0.045897211203040765
+          ],
+          "draws": 5000
+        },
+        "locf_growth": {
+          "difference_other_minus_mrhrn": 0.014998408402552954,
+          "ci95": [
+            -0.0808560727490304,
+            0.11147843340699796
+          ],
+          "draws": 5000
+        },
+        "growth_10pct": {
+          "difference_other_minus_mrhrn": -0.014532132175427703,
+          "ci95": [
+            -0.22720409605924843,
+            0.08225162958937711
+          ],
+          "draws": 5000
+        },
+        "flat_gru_growth_10pct": {
+          "difference_other_minus_mrhrn": 0.1489470279298799,
+          "ci95": [
+            -0.28562323748229673,
+            0.38272620767150517
+          ],
+          "draws": 5000
+        },
+        "constant": {
+          "difference_other_minus_mrhrn": -0.3125218422384034,
+          "ci95": [
+            -0.43126029382671227,
+            -0.2706888813572508
+          ],
+          "draws": 5000
+        },
+        "cohort": {
+          "difference_other_minus_mrhrn": -0.30253290595584914,
+          "ci95": [
+            -0.42245887783749714,
+            -0.26408264272618354
+          ],
+          "draws": 5000
+        }
+      },
+      "two_way": {
+        "flat_gru": {
+          "difference_other_minus_mrhrn": 0.09340745817773599,
+          "ci95": [
+            -0.12694112618069323,
+            0.29374558492236647
+          ],
+          "draws": 5000
+        },
+        "patch_encoder": {
+          "difference_other_minus_mrhrn": 0.03849892600687799,
+          "ci95": [
+            -0.0677288061882401,
+            0.14272980238235397
+          ],
+          "draws": 5000
+        },
+        "inverted_encoder": {
+          "difference_other_minus_mrhrn": -0.15883346439136714,
+          "ci95": [
+            -0.4546377204010826,
+            -0.05777143197586278
+          ],
+          "draws": 5000
+        },
+        "mrhrn_6h": {
+          "difference_other_minus_mrhrn": -0.08849000005820384,
+          "ci95": [
+            -0.20151326358028848,
+            -0.025809618622572795
+          ],
+          "draws": 5000
+        },
+        "flat_gru_6h": {
+          "difference_other_minus_mrhrn": 0.19477703597041796,
+          "ci95": [
+            -0.012127394640707835,
+            0.4464677087894567
+          ],
+          "draws": 5000
+        },
+        "no_growth": {
+          "difference_other_minus_mrhrn": 0.1885592177638049,
+          "ci95": [
+            -0.24678011478792578,
+            0.5006051947168471
+          ],
+          "draws": 5000
+        },
+        "no_past_harvest": {
+          "difference_other_minus_mrhrn": -0.13927923987644797,
+          "ci95": [
+            -0.31660426992277496,
+            -0.038767669070997754
+          ],
+          "draws": 5000
+        },
+        "softmax": {
+          "difference_other_minus_mrhrn": 0.05744169642629893,
+          "ci95": [
+            -0.14152800059033258,
+            0.28582821292304117
+          ],
+          "draws": 5000
+        },
+        "uniform_mean": {
+          "difference_other_minus_mrhrn": 0.1118155665445375,
+          "ci95": [
+            -0.06065088232987938,
+            0.3277811998158499
+          ],
+          "draws": 5000
+        },
+        "unconditional_gate": {
+          "difference_other_minus_mrhrn": 0.18245741482280042,
+          "ci95": [
+            0.03837402065300662,
+            0.3980023433984451
+          ],
+          "draws": 5000
+        },
+        "no_lowfreq": {
+          "difference_other_minus_mrhrn": -0.028711071356815943,
+          "ci95": [
+            -0.21032952508745684,
+            0.14064214117396864
+          ],
+          "draws": 5000
+        },
+        "zero_missing_query": {
+          "difference_other_minus_mrhrn": -0.08373942901477593,
+          "ci95": [
+            -0.12627316844554137,
+            -0.046157453636073625
+          ],
+          "draws": 5000
+        },
+        "locf_growth": {
+          "difference_other_minus_mrhrn": 0.014998408402552954,
+          "ci95": [
+            -0.08031180571423496,
+            0.11489916487176216
+          ],
+          "draws": 5000
+        },
+        "growth_10pct": {
+          "difference_other_minus_mrhrn": -0.014532132175427703,
+          "ci95": [
+            -0.23428586726145548,
+            0.1119996462705459
+          ],
+          "draws": 5000
+        },
+        "flat_gru_growth_10pct": {
+          "difference_other_minus_mrhrn": 0.1489470279298799,
+          "ci95": [
+            -0.30003818880199934,
+            0.39052316602561415
+          ],
+          "draws": 5000
+        },
+        "constant": {
+          "difference_other_minus_mrhrn": -0.3125218422384034,
+          "ci95": [
+            -0.4488760589830821,
+            -0.26586188231586727
+          ],
+          "draws": 5000
+        },
+        "cohort": {
+          "difference_other_minus_mrhrn": -0.30253290595584914,
+          "ci95": [
+            -0.441057558040196,
+            -0.25773686795584005
+          ],
+          "draws": 5000
+        }
+      }
+    }
+  }
+}

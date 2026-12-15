@@ -1,0 +1,11 @@
+{
+  "method": "flat_gru_growth_10pct",
+  "protocol": "forward",
+  "fold": 2,
+  "seed": 1,
+  "n": 528,
+  "rmse": 1.9125742197966003,
+  "parameters": 22017,
+  "epochs": 150,
+  "seconds": 58.19
+}

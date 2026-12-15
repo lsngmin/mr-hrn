@@ -1,0 +1,11 @@
+{
+  "method": "no_past_harvest",
+  "protocol": "year",
+  "fold": 0,
+  "seed": 2,
+  "n": 413,
+  "rmse": 1.1953992479544473,
+  "parameters": 97412,
+  "epochs": 150,
+  "seconds": 178.93
+}

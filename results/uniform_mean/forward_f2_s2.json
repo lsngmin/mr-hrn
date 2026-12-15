@@ -1,0 +1,11 @@
+{
+  "method": "uniform_mean",
+  "protocol": "forward",
+  "fold": 2,
+  "seed": 2,
+  "n": 528,
+  "rmse": 1.2325564477073836,
+  "parameters": 97412,
+  "epochs": 150,
+  "seconds": 110.37
+}

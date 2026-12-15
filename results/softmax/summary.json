@@ -1,0 +1,149 @@
+{
+  "method": {
+    "id": "softmax",
+    "group": 1,
+    "mid_fusion": "softmax"
+  },
+  "records": [
+    {
+      "method": "softmax",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 2,
+      "n": 540,
+      "rmse": 1.1505497022665643,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 40.72
+    },
+    {
+      "method": "softmax",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 2,
+      "n": 528,
+      "rmse": 1.2526091520429228,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 121.83
+    },
+    {
+      "method": "softmax",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 2,
+      "n": 535,
+      "rmse": 1.8155326943411116,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 80.72
+    },
+    {
+      "method": "softmax",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 0,
+      "n": 528,
+      "rmse": 0.9704397012045448,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 97.48
+    },
+    {
+      "method": "softmax",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 1,
+      "n": 535,
+      "rmse": 1.4123811077020048,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 80.98
+    },
+    {
+      "method": "softmax",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 1,
+      "n": 528,
+      "rmse": 0.7166024255371908,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 118.02
+    },
+    {
+      "method": "softmax",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 1,
+      "n": 540,
+      "rmse": 1.0967723895783326,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 41.94
+    },
+    {
+      "method": "softmax",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 1,
+      "n": 413,
+      "rmse": 1.2125524258253275,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 0,
+      "execution_type": "archived_same_configuration",
+      "source_prediction_file": "/home/smin/mrhan/results/v2/pred/v2_softmax_L=3_주평균.npz",
+      "source_sha256": "2ebb5df87d6eca35dc3451ba28d4769d693b6c5e06d34296241de87d2683878e",
+      "reuse_basis": "same fixed-150-epoch annual configuration; full/softmax seed-0 replay verified; all targets and plant identities aligned; no weekly or sparsity reuse"
+    },
+    {
+      "method": "softmax",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 0,
+      "n": 535,
+      "rmse": 1.7785779574107672,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 69.16
+    },
+    {
+      "method": "softmax",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 0,
+      "n": 413,
+      "rmse": 1.1822249586583855,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 155.81
+    },
+    {
+      "method": "softmax",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 0,
+      "n": 540,
+      "rmse": 1.4367960777470006,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 33.15
+    },
+    {
+      "method": "softmax",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 2,
+      "n": 413,
+      "rmse": 1.1732597802475753,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 0,
+      "execution_type": "archived_same_configuration",
+      "source_prediction_file": "/home/smin/mrhan/results/v2/pred/v2_softmax_L=3_주평균.npz",
+      "source_sha256": "2ebb5df87d6eca35dc3451ba28d4769d693b6c5e06d34296241de87d2683878e",
+      "reuse_basis": "same fixed-150-epoch annual configuration; full/softmax seed-0 replay verified; all targets and plant identities aligned; no weekly or sparsity reuse"
+    }
+  ]
+}

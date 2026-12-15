@@ -1,0 +1,15 @@
+{
+  "method": "softmax",
+  "protocol": "year",
+  "fold": 0,
+  "seed": 1,
+  "n": 413,
+  "rmse": 1.2125524258253275,
+  "parameters": 97412,
+  "epochs": 150,
+  "seconds": 0,
+  "execution_type": "archived_same_configuration",
+  "source_prediction_file": "/home/smin/mrhan/results/v2/pred/v2_softmax_L=3_주평균.npz",
+  "source_sha256": "2ebb5df87d6eca35dc3451ba28d4769d693b6c5e06d34296241de87d2683878e",
+  "reuse_basis": "same fixed-150-epoch annual configuration; full/softmax seed-0 replay verified; all targets and plant identities aligned; no weekly or sparsity reuse"
+}

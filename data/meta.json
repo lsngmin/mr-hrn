@@ -1,0 +1,30 @@
+{
+  "source": "Salagovic et al. (2024), Mendeley tkbkzdt5nr v2, CC BY 4.0",
+  "train_year": 2018,
+  "test_year": 2019,
+  "n_train": 2622,
+  "n_test": 413,
+  "n_plants_train": 137,
+  "n_plants_test": 21,
+  "shape_X": [
+    7,
+    96,
+    2
+  ],
+  "resample": "15min",
+  "K_values": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "primary_K": 4,
+  "n_folds": 5,
+  "seed": 42,
+  "unique_env_sequences_per_year": 20,
+  "require_growth": false,
+  "growth_observed_train": 0.7208237986270023,
+  "growth_observed_test": 0.7530266343825666
+}

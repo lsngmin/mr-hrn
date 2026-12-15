@@ -1,0 +1,141 @@
+{
+  "method": {
+    "id": "locf_growth",
+    "group": 1,
+    "missing": "locf"
+  },
+  "records": [
+    {
+      "method": "locf_growth",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 2,
+      "n": 540,
+      "rmse": 1.4152643191395062,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 40.62
+    },
+    {
+      "method": "locf_growth",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 2,
+      "n": 528,
+      "rmse": 1.156111497648295,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 110.65
+    },
+    {
+      "method": "locf_growth",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 2,
+      "n": 535,
+      "rmse": 1.4710871624447384,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 80.64
+    },
+    {
+      "method": "locf_growth",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 0,
+      "n": 528,
+      "rmse": 1.2734843858445226,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 117.24
+    },
+    {
+      "method": "locf_growth",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 1,
+      "n": 535,
+      "rmse": 1.1230666473011974,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 80.74
+    },
+    {
+      "method": "locf_growth",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 1,
+      "n": 528,
+      "rmse": 0.8385334291274884,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 117.58
+    },
+    {
+      "method": "locf_growth",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 1,
+      "n": 540,
+      "rmse": 1.2742757163989709,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 40.74
+    },
+    {
+      "method": "locf_growth",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 1,
+      "n": 413,
+      "rmse": 1.2143763963762286,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 185.48
+    },
+    {
+      "method": "locf_growth",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 0,
+      "n": 535,
+      "rmse": 1.7800093237058758,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 81.09
+    },
+    {
+      "method": "locf_growth",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 0,
+      "n": 413,
+      "rmse": 1.077231165988013,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 186.83
+    },
+    {
+      "method": "locf_growth",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 0,
+      "n": 540,
+      "rmse": 1.0755537627231073,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 40.76
+    },
+    {
+      "method": "locf_growth",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 2,
+      "n": 413,
+      "rmse": 1.1455040917404136,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 184.16
+    }
+  ]
+}

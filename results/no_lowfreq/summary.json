@@ -1,0 +1,141 @@
+{
+  "method": {
+    "id": "no_lowfreq",
+    "group": 1,
+    "ablation": "no_lowfreq"
+  },
+  "records": [
+    {
+      "method": "no_lowfreq",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 2,
+      "n": 540,
+      "rmse": 0.8369274301694289,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 40.92
+    },
+    {
+      "method": "no_lowfreq",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 2,
+      "n": 528,
+      "rmse": 1.0372087342844,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 117.75
+    },
+    {
+      "method": "no_lowfreq",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 2,
+      "n": 535,
+      "rmse": 1.5072087157662861,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 80.53
+    },
+    {
+      "method": "no_lowfreq",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 0,
+      "n": 528,
+      "rmse": 0.989138072687386,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 117.39
+    },
+    {
+      "method": "no_lowfreq",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 1,
+      "n": 535,
+      "rmse": 1.2536440397778132,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 81.25
+    },
+    {
+      "method": "no_lowfreq",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 1,
+      "n": 528,
+      "rmse": 0.8187069698923166,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 117.46
+    },
+    {
+      "method": "no_lowfreq",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 1,
+      "n": 540,
+      "rmse": 1.59442208338163,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 40.93
+    },
+    {
+      "method": "no_lowfreq",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 1,
+      "n": 413,
+      "rmse": 1.1032586953240873,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 185.81
+    },
+    {
+      "method": "no_lowfreq",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 0,
+      "n": 535,
+      "rmse": 1.4291190437381966,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 81.32
+    },
+    {
+      "method": "no_lowfreq",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 0,
+      "n": 413,
+      "rmse": 1.1279395390714833,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 175.45
+    },
+    {
+      "method": "no_lowfreq",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 0,
+      "n": 540,
+      "rmse": 1.428058751094463,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 40.3
+    },
+    {
+      "method": "no_lowfreq",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 2,
+      "n": 413,
+      "rmse": 1.1965069456191288,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 185.17
+    }
+  ]
+}

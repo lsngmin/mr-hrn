@@ -1,0 +1,141 @@
+{
+  "method": {
+    "id": "no_past_harvest",
+    "group": 0,
+    "ablation": "no_past"
+  },
+  "records": [
+    {
+      "method": "no_past_harvest",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 2,
+      "n": 540,
+      "rmse": 1.2438005514879464,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 39.39
+    },
+    {
+      "method": "no_past_harvest",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 2,
+      "n": 528,
+      "rmse": 1.6276442251215013,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 115.55
+    },
+    {
+      "method": "no_past_harvest",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 2,
+      "n": 535,
+      "rmse": 0.9651851700834513,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 78.61
+    },
+    {
+      "method": "no_past_harvest",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 0,
+      "n": 528,
+      "rmse": 1.432121873825996,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 101.62
+    },
+    {
+      "method": "no_past_harvest",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 1,
+      "n": 535,
+      "rmse": 1.0179499296240175,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 78.28
+    },
+    {
+      "method": "no_past_harvest",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 1,
+      "n": 528,
+      "rmse": 0.6713697528541113,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 113.87
+    },
+    {
+      "method": "no_past_harvest",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 1,
+      "n": 540,
+      "rmse": 1.0690248882061113,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 38.95
+    },
+    {
+      "method": "no_past_harvest",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 1,
+      "n": 413,
+      "rmse": 1.2508761906823014,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 169.14
+    },
+    {
+      "method": "no_past_harvest",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 0,
+      "n": 535,
+      "rmse": 1.0672619581750276,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 69.26
+    },
+    {
+      "method": "no_past_harvest",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 0,
+      "n": 413,
+      "rmse": 1.1928529804855843,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 159.38
+    },
+    {
+      "method": "no_past_harvest",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 0,
+      "n": 540,
+      "rmse": 0.8980674216541975,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 35.47
+    },
+    {
+      "method": "no_past_harvest",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 2,
+      "n": 413,
+      "rmse": 1.1953992479544473,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 178.93
+    }
+  ]
+}

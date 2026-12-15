@@ -1,0 +1,15 @@
+{
+  "method": "unconditional_gate",
+  "protocol": "year",
+  "fold": 0,
+  "seed": 0,
+  "n": 413,
+  "rmse": 1.1152920395935084,
+  "parameters": 97412,
+  "epochs": 150,
+  "seconds": 0,
+  "execution_type": "archived_same_configuration",
+  "source_prediction_file": "/home/smin/mrhan/results/v2/pred/v2_uncond_L=3_주평균.npz",
+  "source_sha256": "0e15b59cdf44c05ab6c5fbac1869c01521454c6b25a464b14b18541e119b4360",
+  "reuse_basis": "same fixed-150-epoch annual configuration; full/softmax seed-0 replay verified; all targets and plant identities aligned; no weekly or sparsity reuse"
+}

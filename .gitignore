@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+data/raw/
+results_rerun*/
+tables_rerun*.md
+figures/out/

@@ -1,0 +1,11 @@
+{
+  "method": "unconditional_gate",
+  "protocol": "forward",
+  "fold": 0,
+  "seed": 1,
+  "n": 540,
+  "rmse": 1.146743979479855,
+  "parameters": 97412,
+  "epochs": 150,
+  "seconds": 40.84
+}

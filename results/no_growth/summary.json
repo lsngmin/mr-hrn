@@ -1,0 +1,141 @@
+{
+  "method": {
+    "id": "no_growth",
+    "group": 0,
+    "ablation": "no_growth"
+  },
+  "records": [
+    {
+      "method": "no_growth",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 2,
+      "n": 540,
+      "rmse": 0.8596961175920006,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 40.27
+    },
+    {
+      "method": "no_growth",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 2,
+      "n": 528,
+      "rmse": 1.3672329287854368,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 116.08
+    },
+    {
+      "method": "no_growth",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 2,
+      "n": 535,
+      "rmse": 1.7886256044691422,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 81.12
+    },
+    {
+      "method": "no_growth",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 0,
+      "n": 528,
+      "rmse": 1.2393832973919463,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 117.61
+    },
+    {
+      "method": "no_growth",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 1,
+      "n": 535,
+      "rmse": 2.101666989128713,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 78.01
+    },
+    {
+      "method": "no_growth",
+      "protocol": "forward",
+      "fold": 2,
+      "seed": 1,
+      "n": 528,
+      "rmse": 1.8692663244037777,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 117.01
+    },
+    {
+      "method": "no_growth",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 1,
+      "n": 540,
+      "rmse": 0.8226685581445398,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 31.94
+    },
+    {
+      "method": "no_growth",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 1,
+      "n": 413,
+      "rmse": 1.0417422234134153,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 171.01
+    },
+    {
+      "method": "no_growth",
+      "protocol": "forward",
+      "fold": 1,
+      "seed": 0,
+      "n": 535,
+      "rmse": 1.2592597042771194,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 80.25
+    },
+    {
+      "method": "no_growth",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 0,
+      "n": 413,
+      "rmse": 1.1432691621682083,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 161.69
+    },
+    {
+      "method": "no_growth",
+      "protocol": "forward",
+      "fold": 0,
+      "seed": 0,
+      "n": 540,
+      "rmse": 1.3935336657567161,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 40.49
+    },
+    {
+      "method": "no_growth",
+      "protocol": "year",
+      "fold": 0,
+      "seed": 2,
+      "n": 413,
+      "rmse": 1.1186677554417834,
+      "parameters": 97412,
+      "epochs": 150,
+      "seconds": 185.01
+    }
+  ]
+}

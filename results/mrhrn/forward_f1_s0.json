@@ -1,0 +1,11 @@
+{
+  "method": "mrhrn",
+  "protocol": "forward",
+  "fold": 1,
+  "seed": 0,
+  "n": 535,
+  "rmse": 1.3841299855015246,
+  "parameters": 97412,
+  "epochs": 150,
+  "seconds": 67.72
+}

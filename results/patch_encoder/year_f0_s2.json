@@ -1,0 +1,11 @@
+{
+  "method": "patch_encoder",
+  "protocol": "year",
+  "fold": 0,
+  "seed": 2,
+  "n": 413,
+  "rmse": 1.2013801534394746,
+  "parameters": 110529,
+  "epochs": 150,
+  "seconds": 199.94
+}

@@ -1,0 +1,11 @@
+{
+  "method": "locf_growth",
+  "protocol": "forward",
+  "fold": 1,
+  "seed": 1,
+  "n": 535,
+  "rmse": 1.1230666473011974,
+  "parameters": 97412,
+  "epochs": 150,
+  "seconds": 80.74
+}

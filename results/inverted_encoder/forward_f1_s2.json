@@ -1,0 +1,11 @@
+{
+  "method": "inverted_encoder",
+  "protocol": "forward",
+  "fold": 1,
+  "seed": 2,
+  "n": 535,
+  "rmse": 1.0308212012199158,
+  "parameters": 238017,
+  "epochs": 150,
+  "seconds": 84.85
+}
