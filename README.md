@@ -2,11 +2,13 @@
 
 English | [한국어](README.ko.md)
 
-Code, data and result files for reproducing the experiments, tables and figures of the paper.
+Yi-Na Jeong, Su-Rak Son, Seung-Min Lee · *Journal of Korea Institute of Information, Electronics, and Communication Technology*, **19**(6), 852–860 (December 2026)
 
-> Yi-Na Jeong, Su-Rak Son, Seung-Min Lee, "Yield Prediction in Protected Horticulture via Hierarchical Fusion of Environmental and Growth Data with Different Sampling Rates", Journal of Korea Institute of Information, Electronics, and Communication Technology (KIIECT), 2026 (accepted 2026-11-27). The paper is written in Korean.
->
-> 정이나, 손수락, 이승민, "측정 주기가 다른 환경 및 생육 정보의 계층적 융합을 통한 시설원예 수확량 예측", 한국정보전자통신기술학회 논문지, 2026.
+측정 주기가 다른 환경 및 생육 정보의 계층적 융합을 통한 시설원예 수확량 예측
+
+Cite the paper (in Korean) using [DOI 10.17661/jkiiect.2026.19.6.852](https://doi.org/10.17661/jkiiect.2026.19.6.852) or [BibTeX](citation.bib).
+
+This repository contains the experiment code, preprocessed data, and prediction results. You can rebuild the [reported tables](tables.md) from the saved results without retraining.
 
 ## Summary
 

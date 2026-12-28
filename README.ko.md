@@ -2,11 +2,13 @@
 
 [English](README.md) | 한국어
 
-논문의 실험, 표, 그림을 재현하기 위한 코드, 데이터, 결과 파일입니다.
+정이나, 손수락, 이승민 · 한국정보전자통신기술학회논문지 제19권 제6호, 852–860쪽 (2026년 12월)
 
-> 정이나, 손수락, 이승민, "측정 주기가 다른 환경 및 생육 정보의 계층적 융합을 통한 시설원예 수확량 예측", 한국정보전자통신기술학회 논문지, 2026 (게재 승인 2026-11-27).
->
-> Yield Prediction in Protected Horticulture via Hierarchical Fusion of Environmental and Growth Data with Different Sampling Rates
+Yield Prediction in Protected Horticulture via Hierarchical Fusion of Environmental and Growth Data with Different Sampling Rates
+
+논문을 인용할 때는 [DOI 10.17661/jkiiect.2026.19.6.852](https://doi.org/10.17661/jkiiect.2026.19.6.852) 또는 [BibTeX](citation.bib)를 사용하세요.
+
+이 저장소에는 논문의 실험 코드와 전처리 데이터, 예측 결과가 포함되어 있습니다. 저장된 결과로 [논문 표](tables.md)를 다시 만들 수 있습니다.
 
 ## 요약
 
